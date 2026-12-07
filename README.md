@@ -9,6 +9,6 @@ more: [zephyrus studio](https://netlify.app)
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <img alt="Contribution snake" src="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fs1lyric/Fs1lyric/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Fs1lyric/Fs1lyric/output/github-contribution-grid-snake.svg" />
 </picture>
