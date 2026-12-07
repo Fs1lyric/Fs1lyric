@@ -1,14 +1,14 @@
-check out my website: https://fs1lyric.github.io/swag/
+check out my website: https://github.io
 
 
-more: [zephyrus studio](https://zephyrus-studio.netlify.app)
+more: [zephyrus studio](https://netlify.app)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Fs1lyric&show_icons=true&hide_title=true&hide_border=true&count_private=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" />
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Fs1lyric&show_icons=true&hide_title=true&hide_border=true&count_private=true&bg_color=ffffff&text_color=24292f&icon_color=0969da&ring_color=0969da" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app" />
+  <img alt="GitHub stats" src="https://vercel.app" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fs1lyric/Fs1lyric/output/snake-dark.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Fs1lyric/Fs1lyric/output/snake-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+  <img alt="Contribution snake" src="https://githubusercontent.com" />
 </picture>
