@@ -8,4 +8,4 @@ more: [zephyrus studio](https://netlify.app)
   <img alt="GitHub stats" src="https://raw.githubusercontent.com/Fs1lyric/Fs1lyric/output/snake-light.svg" />
 </picture>
 
-https://github-readme-stats-sigma-five.vercel.app/api?username=Fs1lyric&show_icons=true&theme=radical
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Fs1lyric&show_icons=true&theme=radical)
