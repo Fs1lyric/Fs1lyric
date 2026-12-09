@@ -4,7 +4,7 @@ check out my website: https://github.io
 more: [zephyrus studio](https://netlify.app)
 
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Fs1lyric&show_icons=true&theme=nightowl)
+![GitHub Stats](https://raw.githubusercontent.com/Fs1lyric/Fs1lyric/output/stats.svg)
 
 
 
