@@ -1,0 +1,20 @@
+<svg width="480" height="296" viewBox="0 0 480 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="volksreader GitHub statistics">
+<rect x="0.5" y="0.5" width="479" height="295" rx="6" fill="#011627" stroke="#1b2b3a"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+<text x="26" y="42" font-size="17" font-weight="600" fill="#7e57c2">volksreader&#39;s GitHub Stats</text>
+<text x="26" y="78" font-size="13" fill="#c5e4fd">Total Stars Earned:</text>
+<text x="454" y="78" font-size="13" font-weight="600" text-anchor="end" fill="#7fdbca">3</text>
+<text x="26" y="108" font-size="13" fill="#c5e4fd">Total Contributions (last year):</text>
+<text x="454" y="108" font-size="13" font-weight="600" text-anchor="end" fill="#7fdbca">2,422</text>
+<text x="26" y="138" font-size="13" fill="#c5e4fd">Public commits:</text>
+<text x="454" y="138" font-size="13" font-weight="600" text-anchor="end" fill="#7fdbca">1,369</text>
+<text x="26" y="168" font-size="13" fill="#c5e4fd">Private contributions:</text>
+<text x="454" y="168" font-size="13" font-weight="600" text-anchor="end" fill="#7fdbca">975</text>
+<text x="26" y="198" font-size="13" fill="#c5e4fd">Total PRs:</text>
+<text x="454" y="198" font-size="13" font-weight="600" text-anchor="end" fill="#7fdbca">2</text>
+<text x="26" y="228" font-size="13" fill="#c5e4fd">Total Issues:</text>
+<text x="454" y="228" font-size="13" font-weight="600" text-anchor="end" fill="#7fdbca">54</text>
+<text x="26" y="258" font-size="13" fill="#c5e4fd">Repositories:</text>
+<text x="454" y="258" font-size="13" font-weight="600" text-anchor="end" fill="#7fdbca">20</text>
+</g>
+</svg>
